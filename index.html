@@ -36,6 +36,8 @@
            background: #fff; color: var(--navy); cursor: pointer; }
   button:hover { background: var(--navy); color: #fff; }
   .small { font-size: 13px; color: var(--muted); }
+  .reset { margin-top: 34px; padding-top: 14px; border-top: 1px solid #e2e5ea; font-size: 13px; color: var(--muted); }
+  .reset a { color: var(--navy); font-weight: 600; }
 </style>
 </head>
 <body>
@@ -52,6 +54,8 @@
     <div class="rules">Open <b>only your own stream</b>. Sign in with your KBTU account.
       The 50-minute timer starts when the quiz opens. One attempt: press <b>Submit</b> before the time is up.</div>
     <div class="bar"><button type="button" onclick="load()">Refresh</button><span class="small" id="checked"></span></div>
+    <p class="reset">Finished and submitted? Leave the computer as it is. Staff:
+      <a href="reset">reset this computer for the next student</a>.</p>
   </main>
 <script>
 // streams.json: {"streams": [{"name": "A", "from": ISO time, "to": ISO time, "url": "…"}], "open": []}

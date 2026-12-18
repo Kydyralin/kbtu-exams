@@ -1,3 +1,3 @@
 # kbtu-exams
 
-The start page Safe Exam Browser opens for the IWaMAD final exam. `links.json` holds the current stream's link (empty url = wait).
+The start page Safe Exam Browser opens for the IWaMAD final exam. `streams.json` holds each stream's quiz link and the times its button works; `open` enables a stream now.

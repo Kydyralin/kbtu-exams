@@ -17,13 +17,7 @@
    "from": "2026-12-18T19:00:00+05:00",
    "to": "2026-12-18T20:00:00+05:00",
    "url": "https://forms.cloud.microsoft/r/Jufg8QTU9A"
-  },
-  {
-   "name": "Test",
-   "url": "https://forms.cloud.microsoft/r/SDGyqkP5bd"
   }
  ],
- "open": [
-  "Test"
- ]
+ "open": []
 }
